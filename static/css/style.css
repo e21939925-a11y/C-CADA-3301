@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+
+:root {
+  color-scheme: light;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #fff;
+  color: #111;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.page {
+  width: min(680px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 42px 0 64px;
+}
+
+.index {
+  margin: 0 0 54px;
+  font: 12px/1.4 Arial, sans-serif;
+  letter-spacing: .18em;
+  color: #777;
+}
+
+.index span { padding: 0 7px; color: #bbb; }
+
+h1 {
+  margin: 0 0 18px;
+  font-size: clamp(38px, 8vw, 58px);
+  font-weight: normal;
+  letter-spacing: -.04em;
+}
+
+.intro, .instruction, .footer {
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.intro { max-width: 520px; }
+.instruction { margin-top: 42px; }
+
+.puzzle-link {
+  display: block;
+  margin: 22px auto 0;
+  width: min(100%, 540px);
+}
+
+.puzzle-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+}
+
+.footer {
+  margin-top: 42px;
+}
+
+@media (max-width: 480px) {
+  .page { padding-top: 28px; }
+  .index { margin-bottom: 38px; }
+  .intro, .instruction, .footer { font-size: 17px; }
+}
