@@ -6,7 +6,7 @@ app = Flask(__name__)
 def index():
     return render_template("index.html")
     
-@app.route("/ikinci-asama")
+@app.route("/a91f03c7")
 def second_puzzle():
     return render_template("duck.html")
     
